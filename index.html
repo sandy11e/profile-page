@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Santhosh Kumar S — Cybersecurity Specialist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="scene">
+    <div class="floating-shapes"></div>
+    <main class="card" id="card">
+      <header class="card-header">
+        <div class="avatar">
+          <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="g" x1="0" x2="1">
+                <stop offset="0" stop-color="#00d4ff"/>
+                <stop offset="1" stop-color="#6a00ff"/>
+              </linearGradient>
+            </defs>
+            <rect width="120" height="120" rx="20" fill="url(#g)"/>
+            <g transform="translate(30,30)" fill="#fff">
+              <circle cx="30" cy="22" r="12"/>
+              <rect x="12" y="48" width="36" height="18" rx="8"/>
+            </g>
+          </svg>
+        </div>
+        <div class="title">
+          <h1>Santhosh Kumar S</h1>
+          <p>Cybersecurity Specialist • B.Sc AI &amp; ML</p>
+        </div>
+        <a class="contact-btn" href="mailto:santhoshsandy3001@gmail.com">Contact</a>
+      </header>
+      <section class="profile">
+        <div class="intro">
+          <h2>About</h2>
+          <p>
+            Department: B.Sc AI &amp; ML<br>
+            College: KPR College of Arts, Science and Research<br>
+            Focused on cybersecurity, penetration testing, vulnerability assessment, and secure ML practices.
+          </p>
+        </div>
+        <div class="tech">
+          <h3>Skills</h3>
+          <ul>
+            <li>Penetration Testing</li>
+            <li>Network Security &amp; Hardening</li>
+            <li>Web App Security (OWASP)</li>
+            <li>Malware Analysis Basics</li>
+            <li>Secure ML &amp; Adversarial Robustness</li>
+            <li>Python, Bash, Wireshark, Metasploit</li>
+          </ul>
+        </div>
+      </section>
+      <section class="projects">
+        <h2>Projects</h2>
+        <div class="grid">
+          <article class="project">
+            <h3>Web App Pentest Toolkit</h3>
+            <p>Automated scanner combining Burp workflow, custom scripts, and exploit templates to report OWASP findings and mitigation.</p>
+            <span class="tag">Tools: Burp, Python</span>
+          </article>
+          <article class="project">
+            <h3>Network Vulnerability Mapper</h3>
+            <p>Agent-based scanner that maps hosts, services, and known CVEs; produces prioritized remediation reports for small networks.</p>
+            <span class="tag">Tools: Nmap, OpenVAS</span>
+          </article>
+          <article class="project">
+            <h3>Secure ML Pipeline</h3>
+            <p>Pipeline to evaluate adversarial robustness, input sanitization, and model hardening techniques for classification tasks.</p>
+            <span class="tag">Tools: PyTorch, Foolbox</span>
+          </article>
+        </div>
+      </section>
+      <section class="achievements">
+        <h2>Achievements</h2>
+        <ul>
+          <li>First Place — FixIT@KPRCAS (Visitor Management System)</li>
+          <li>Completed multiple Capture The Flag (CTF) challenges at beginner and intermediate levels</li>
+          <li>Published a mini-report on secure model deployment practices for campus projects</li>
+        </ul>
+      </section>
+      <footer class="card-footer">
+        <div class="left">
+          <p>KPR College of Arts, Science and Research</p>
+        </div>
+        <div class="right">
+          <button id="download" class="btn">Download Resume</button>
+          <button id="copyEmail" class="btn ghost">Copy Email</button>
+        </div>
+      </footer>
+    </main>
+  </div>
+  <script src="script.js" defer></script>
+</body>
+</html>
